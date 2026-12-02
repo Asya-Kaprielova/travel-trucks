@@ -22,7 +22,6 @@
 - **Image Gallery** — browse camper photos using an interactive thumbnail gallery.
 - **Customer Reviews** — view customer feedback and ratings for individual campers.
 - **Booking Requests** — submit a booking request through a contact form.
-- **Responsive Design** — an interface adapted for different screen sizes.
 
 ---
 
