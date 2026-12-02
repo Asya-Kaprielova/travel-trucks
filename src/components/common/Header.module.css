@@ -1,0 +1,52 @@
+.header {
+  width: 100%;
+  background-color: #ffffff;
+  border-bottom: 1px solid #dadde1;
+  padding: 20px 0;
+}
+
+.container {
+  max-width: 1312px;
+  margin: 0 auto;
+  padding: 0 16px;
+  display: flex;
+  align-items: center;
+  position: relative; /* Робимо контейнер базою для центрування навігації */
+  min-height: 40px;
+  background: var(--inputs);
+}
+
+.logoLink {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+  z-index: 2; /* Логотип поверх усього */
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  position: absolute;
+  left: 50%;
+  transform: translateX(
+    -50%
+  ); /* Ідеально центрує навігацію незалежно від ширини екрана */
+}
+
+.link {
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 500;
+  color: #101828; /* Темний колір тексту, що перебиває глобальний inherit */
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.link:hover {
+  color: #587065;
+}
+
+.active {
+  color: #587065;
+}
